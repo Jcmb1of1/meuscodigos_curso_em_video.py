@@ -1,0 +1,2 @@
+brasileirao = ('Palmeiras', 'Flamengo', 'Atlético-PR', 'Fluminense', 'Bragantino', 'Bahia', 'Cruzeiro', 'Coritiba', 'São Paulo', 'Botafogo', 'Atlético-MG', 'EC Vitória', 'Corinthians', 'Internacional', 'Santos', 'Grêmio', 'Vasco da Gama', 'Mirassol', 'Remo', 'Chapecoense')
+print(f'5 Primeiros: {brasileirao[0:5]}\nQuatro ultimos: {brasileirao[-4:]}\nEm ordem alfabética: {sorted(brasileirao)}\nPosicao Chapecoense: {brasileirao.index("Chapecoense")+1}')

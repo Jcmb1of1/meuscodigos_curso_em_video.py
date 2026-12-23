@@ -1,0 +1,12 @@
+# Configurações da IDE
+.idea/
+
+# Ambiente virtual
+.venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Arquivos de áudio
+*.mp3
